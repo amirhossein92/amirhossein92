@@ -1,4 +1,4 @@
-# Hi, I'm Amirhossein 👋
+# Hi, I'm Amir 👋
 
 I'm a software developer at Simulingo Oy in Helsinki. I build web, mobile and desktop apps, mostly with **TypeScript/React**, **Flutter** and **C#/.NET**, and I use **Python** for AI services.
 
